@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /account
+Disallow: /api
+Disallow: /private-registry
+
+# Sitemaps
+Sitemap: https://www.trouly.nl/sitemap.xml
+Sitemap: https://www.trouly.nl/blog/sitemap_index.xml

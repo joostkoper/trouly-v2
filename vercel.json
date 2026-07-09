@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/blog/:path*",
+      "destination": "https://blog.trouly.nl/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/registry/:id",
+      "destination": "/registry/[id]"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/cleanup-email-tokens",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/reap-payment-reservations",
+      "schedule": "0 4 * * *"
+    }
+  ]
+}
